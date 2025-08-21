@@ -1,0 +1,33 @@
+{
+    "MicroPython.executeButton": [
+        {
+            "text": "▶",
+            "tooltip": "运行",
+            "alignment": "left",
+            "command": "extension.executeFile",
+            "priority": 3.5
+        }
+    ],
+    "MicroPython.syncButton": [
+        {
+            "text": "$(sync)",
+            "tooltip": "同步",
+            "alignment": "left",
+            "command": "extension.execute",
+            "priority": 4
+        }
+    ],
+    "files.associations": {
+        "*.txt": "plaintext",
+        "*.dat": "cpp",
+        "ad.h": "c",
+        "stdarg.h": "c",
+        "serial.h": "c",
+        "stdio.h": "c",
+        "delay.h": "c",
+        "pwm.h": "c",
+        "stdlib.h": "c",
+        "mpu6050.h": "c"
+    },
+    "commentTranslate.targetLanguage": "zh-CN"
+}
